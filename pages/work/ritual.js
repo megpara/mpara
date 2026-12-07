@@ -80,7 +80,7 @@ export default function Ritual() {
                         </div>
                     ))}
                     <div className="w-full pt-[70%] relative">
-                        <iframe src="https://player.vimeo.com/video/1175342363?h=fb0e4202f5&autoplay=1&title=0&byline=0&portrait=0" className="w-full absolute h-full top-0 left-0" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen />
+                        <iframe src="https://player.vimeo.com/video/1175342363?h=fb0e4202f5&autoplay=1&title=0&byline=0&portrait=0" className="w-full absolute h-full top-0 left-0" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowFullScreen />
                     </div>
                     </div>
                 </div>

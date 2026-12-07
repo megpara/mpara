@@ -7,6 +7,13 @@ import Image from "next/image";
 
 const works = [
     {
+        media: "/work/simulacra/simulacra1.jpg",
+        title: "L.A. Dance Project's LAUNCH:LA 2025 | Simulacra",
+        subtitle: "Concept, choreography, and direction",
+        type: "image",
+        url: "/work/simulacra",
+    },
+    {
         media: "/work/ritual/group.jpg",
         title: "Ritual",
         subtitle: "A film by EMPARA & SUUVI",
@@ -21,11 +28,11 @@ const works = [
         url: "/work/siretok",
     },
     {
-        media: "/work/simulacra/simulacra1.jpg",
-        title: "L.A. Dance Project's LAUNCH:LA 2025 | Simulacra",
-        subtitle: "Concept, choreography, and direction",
+        media: "/work/regenesis/regenesis11_smaller.jpg",
+        title: "REGENESIS | NOW Festival REDCAT and Media Art Xploration's MAXmachina",
+        subtitle: "Choreography",
         type: "image",
-        url: "/work/simulacra",
+        url: "/work/regenesis",
     },
     {
         media: "/work/babst.jpg",
