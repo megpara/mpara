@@ -7,11 +7,11 @@ import Image from "next/image";
 
 const works = [
     {
-        media: "/work/simulacra/simulacra1.jpg",
-        title: "L.A. Dance Project's LAUNCH:LA 2025 | Simulacra",
-        subtitle: "Concept, choreography, and direction",
+        media: "/work/regenesis/regenesis11_smaller.jpg",
+        title: "REGENESIS | NOW Festival REDCAT and Media Art Xploration's MAXmachina",
+        subtitle: "Choreography",
         type: "image",
-        url: "/work/simulacra",
+        url: "/work/regenesis",
     },
     {
         media: "/work/ritual/group.jpg",
@@ -27,19 +27,19 @@ const works = [
         type: "image",
         url: "/work/siretok",
     },
-    {
-        media: "/work/regenesis/regenesis11_smaller.jpg",
-        title: "REGENESIS | NOW Festival REDCAT and Media Art Xploration's MAXmachina",
-        subtitle: "Choreography",
-        type: "image",
-        url: "/work/regenesis",
-    },
-    {
+        {
         media: "/work/babst.jpg",
         title: "Babst Gallery",
         subtitle: "In collaboration with flautist Daniela Mars",
         type: "image",
         url: "/work/babst",
+    },
+    {
+        media: "/work/simulacra/simulacra1.jpg",
+        title: "L.A. Dance Project's LAUNCH:LA 2025 | Simulacra",
+        subtitle: "Concept, choreography, and direction",
+        type: "image",
+        url: "/work/simulacra",
     },
     {
         media: "/work/soho/6.JPG",
@@ -54,6 +54,13 @@ const works = [
         subtitle: "Empara guest performance",
         type: "image",
         url: "/work/bozomag"
+    },
+    {
+        media: "/work/theherd/theherdcover.png",
+        title: "The Herd",
+        subtitle: "Choreography",
+        type: "image",
+        url: "/work/theherd",
     },
     {
         media: "/work/bloodlust/1.jpg",
